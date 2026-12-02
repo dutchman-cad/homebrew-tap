@@ -10,12 +10,12 @@ class Dutchman < Formula
 
   bottle do
     root_url "https://github.com/dutchman-cad/homebrew-tap/releases/download/dutchman-0.4.1"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "58f67358f1651cb5c31761d06afb9586a02353bf8301950acf8ab0c631d829ff"
-    sha256 cellar: :any_skip_relocation, arm64_big_sur: "58f67358f1651cb5c31761d06afb9586a02353bf8301950acf8ab0c631d829ff"
-    sha256 cellar: :any_skip_relocation, sonoma:        "77e6b6cb900df355a0bf6d9d46e9f5a1662bdefa19a6566946e8d4891b3b24a9"
-    sha256 cellar: :any_skip_relocation, big_sur:       "77e6b6cb900df355a0bf6d9d46e9f5a1662bdefa19a6566946e8d4891b3b24a9"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "c43afe118c21277da70f845fa0ce71a02dbff8e8732e65a10b6eed3895b80294"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "b8212304f7c020f70a37d0b461e01824ebe9215ee01ba3b154329982c86d6d2e"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "6683b0616b7f60397e0db1a7fb556e5777c4974fbc8fd6a2c173b092a0fdb1c0"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "6683b0616b7f60397e0db1a7fb556e5777c4974fbc8fd6a2c173b092a0fdb1c0"
+    sha256 cellar: :any_skip_relocation, sonoma:        "ac441262260b2b6df2a0cfa7dbe2634742984c06fe9655d4553a78151473d6de"
+    sha256 cellar: :any_skip_relocation, big_sur:       "ac441262260b2b6df2a0cfa7dbe2634742984c06fe9655d4553a78151473d6de"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "3023eb18f6a7645caa459c3c66ed04a626cadeccda6df6e6f60d7bea935f7166"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "8dd7e8e193a376e91410964e59d9897f693ff22e4230e5425c4a782c3ac2fc7b"
   end
 
   on_macos do
