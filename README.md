@@ -2,7 +2,7 @@
 
 [![Discord](https://img.shields.io/badge/Discord-Dutchman%20CAD-5865F2?logo=discord&logoColor=white)](https://discord.gg/yTcseBEdeu)
 
-Homebrew packages for Dutchman Convert and Pilot on macOS and Linux.
+Homebrew packages for [Dutchman Convert](https://github.com/dutchman-cad/dutchman) ([releases](https://github.com/dutchman-cad/dutchman/releases)) and [Pilot](https://github.com/dutchman-cad/pilot) ([releases](https://github.com/dutchman-cad/pilot/releases)) on macOS and Linux.
 
 ```sh
 brew install dutchman-cad/tap/dutchman
