@@ -11,7 +11,7 @@ brew install dutchman-cad/tap/dutchman
 The `dutchman` command runs Dutchman Convert, including the built-in
 `dutchman pilot`. The package also includes `dutchman-mcp` and `dutchman-gui`.
 
-On macOS, the Dutchman Convert app, in Applications and Launchpad:
+On macOS, install the Dutchman Convert app in Applications; it appears as **Dutchman** in Launchpad:
 
 ```sh
 brew install --cask dutchman-cad/tap/dutchman-convert
@@ -20,7 +20,7 @@ brew install --cask dutchman-cad/tap/dutchman-convert
 The app is not signed with an Apple Developer ID, and Homebrew quarantines apps
 it installs, so the first time you open it macOS stops it. Click **Done**, then
 open **System Settings** › **Privacy & Security** and click **Open Anyway**, as
-for the [disk image](https://github.com/dutchman-cad/dutchman/blob/main/docs/guide.md#opening-the-app-the-first-time).
+for the [disk image](https://github.com/dutchman-cad/dutchman/blob/main/docs/install.md#opening-the-app-the-first-time).
 Or clear the quarantine flag once:
 
 ```sh
