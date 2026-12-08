@@ -15,31 +15,31 @@ class DutchmanPilot < Formula
   end
 
   bottle do
-    root_url "https://github.com/dutchman-cad/homebrew-tap/releases/download/dutchman-pilot-0.1.0-beta.9"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "0a6054fb1cebf3c10f2179c30aec47a0a502d0107bf75ef69a4c24881ad7f7bd"
-    sha256 cellar: :any_skip_relocation, arm64_big_sur: "0a6054fb1cebf3c10f2179c30aec47a0a502d0107bf75ef69a4c24881ad7f7bd"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "64fd90b107ba70672bc6e34b48052617901beedd06f18d58a6f58ac61bd34359"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "ccf4a58e143ef3daca605357dd4db769e350812dab21c29b46f0c327c6061bae"
+    root_url "https://github.com/dutchman-cad/homebrew-tap/releases/download/dutchman-pilot-0.1.0-beta.10"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "b37677115040fbd3c2b86dca812569ed090888d6d70c3074781f155c1d78105b"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "b37677115040fbd3c2b86dca812569ed090888d6d70c3074781f155c1d78105b"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "b68bb712547044f5d406c5334b9ab069d15ee0fb147ef536572a2205eb4a5dff"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "aa63faefe71ecbc9f526c9aa2dde7534841cf3eb49f506b17135988af9faa217"
   end
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/dutchman-cad/pilot/releases/download/v0.1.0-beta.9/pilot-0.1.0-beta.9-aarch64-macos.tar.gz"
-      sha256 "d9b1c57c7932aeb0af67eba9fc62f397c9fd09ede98973ebb40a05671d9f757b"
+      url "https://github.com/dutchman-cad/pilot/releases/download/v0.1.0-beta.10/pilot-0.1.0-beta.10-aarch64-macos.tar.gz"
+      sha256 "4259d07673101d76d6b275e3941a1864c03620e58543d79ce1383a1995f5540f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dutchman-cad/pilot/releases/download/v0.1.0-beta.9/pilot-0.1.0-beta.9-aarch64-linux.tar.gz"
-      sha256 "121852bca354000d950a5c5094f4601f3265b1f3085266054243616ca0e0436a"
+      url "https://github.com/dutchman-cad/pilot/releases/download/v0.1.0-beta.10/pilot-0.1.0-beta.10-aarch64-linux.tar.gz"
+      sha256 "397904ecef55eb9fac5e6c0672c9be91fedb89e238e1f69edfd7a155eb63116a"
     end
 
     on_intel do
-      url "https://github.com/dutchman-cad/pilot/releases/download/v0.1.0-beta.9/pilot-0.1.0-beta.9-x86_64-linux.tar.gz"
-      sha256 "c62cf428a9ea2afa8761be5555f7528272e1e594bfe1452ee903fe6d2aa34b4b"
+      url "https://github.com/dutchman-cad/pilot/releases/download/v0.1.0-beta.10/pilot-0.1.0-beta.10-x86_64-linux.tar.gz"
+      sha256 "45b2543db9deea306a977036b85bb8248c7301027407d432c9f3c2bba4697476"
     end
   end
 
