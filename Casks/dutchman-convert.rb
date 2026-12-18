@@ -1,6 +1,6 @@
 cask "dutchman-convert" do
-  version "0.6.0"
-  sha256 "0a14d636eff60ed6b8d5dffe02d5d693e22ac1a7e5a450f8c46d5e73595b8943"
+  version "0.6.1"
+  sha256 "384c5ca4fef5a9e10c156bc33fd891b12e1f129027390b6b22bcc8829f8508e5"
 
   url "https://github.com/dutchman-cad/dutchman/releases/download/v#{version}/dutchman-#{version}-macos-universal.dmg"
   name "Dutchman Convert"
