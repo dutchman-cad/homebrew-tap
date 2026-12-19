@@ -9,36 +9,36 @@ class Dutchman < Formula
   end
 
   bottle do
-    root_url "https://github.com/dutchman-cad/homebrew-tap/releases/download/dutchman-0.6.1"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "101b9adb85f7d1abba5f1e56abe189a9c2a3d8af99734f38bafad31c2a319100"
-    sha256 cellar: :any_skip_relocation, arm64_big_sur: "101b9adb85f7d1abba5f1e56abe189a9c2a3d8af99734f38bafad31c2a319100"
-    sha256 cellar: :any_skip_relocation, sonoma:        "1c38b8c781f3961a453ed942678c6a5ca3f55b49717fb7fe1d8833aae02d5822"
-    sha256 cellar: :any_skip_relocation, big_sur:       "1c38b8c781f3961a453ed942678c6a5ca3f55b49717fb7fe1d8833aae02d5822"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "87422a9553885ff73bdee0753dc94826c23e974026acd50306841a810056aca7"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "08b517603bcfe7bdb170d0c5cf19eb3adb5ea80887135a6640b2f60a6aa18b5f"
+    root_url "https://github.com/dutchman-cad/homebrew-tap/releases/download/dutchman-0.6.2"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "cb13e55c43184d4a8989d5d14439eb1ef2f27aee3265d55c06faf3c2ac04f815"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "cb13e55c43184d4a8989d5d14439eb1ef2f27aee3265d55c06faf3c2ac04f815"
+    sha256 cellar: :any_skip_relocation, sonoma:        "4c1e758dd2f28eeacc72a569e8369ff320e05118fd93d4a06f8fe17cbca9635d"
+    sha256 cellar: :any_skip_relocation, big_sur:       "4c1e758dd2f28eeacc72a569e8369ff320e05118fd93d4a06f8fe17cbca9635d"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "71cd7daa3e7bce5b0dd754586ca7d8e8dd51c2a0e6a034b086701e192806a0ee"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "048983bab692c442d75181265c7f52df0237051bd9e207ded5f46943d8472135"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/dutchman-cad/dutchman/releases/download/v0.6.1/dutchman-0.6.1-aarch64-apple-darwin.tar.gz"
-      sha256 "abf453ee237a2bd6c3a651eddc6a1018705d1b299a282eb50923b12ca987c18a"
+      url "https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-0.6.2-aarch64-apple-darwin.tar.gz"
+      sha256 "003777b8f45acf1d5b6d344b70df33bd241ff68cc8469113162f3272aae449bb"
     end
 
     on_intel do
-      url "https://github.com/dutchman-cad/dutchman/releases/download/v0.6.1/dutchman-0.6.1-x86_64-apple-darwin.tar.gz"
-      sha256 "d9940beca987e3817ba4396a993cb10a9ff11492c2908a77dcb747836693299e"
+      url "https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-0.6.2-x86_64-apple-darwin.tar.gz"
+      sha256 "bef54ab0de1c17f98cd4ab5bdc8c6110db05d818ee44f5417a831b8650a7da6a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dutchman-cad/dutchman/releases/download/v0.6.1/dutchman-0.6.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "21d325c1eb37a2afbb07c405b39678ea504b04777c6166ae065a70379868704a"
+      url "https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-0.6.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8101a8704e47800954d55445760072d2d169f979d319b768a98598623ef08242"
     end
 
     on_intel do
-      url "https://github.com/dutchman-cad/dutchman/releases/download/v0.6.1/dutchman-0.6.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5d8963d02780ea00928ff99de13132a405134c85c2c84002e702fb5927944254"
+      url "https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-0.6.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9182d26e898b7f80acc51f90d07737824a7d7fb68abd4aa2f3094efff1d06f30"
     end
   end
 
